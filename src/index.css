@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --brand-1: #6366f1; /* primary purple */
+}
+
+html, body, #root { height: 100%; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-background text-text-primary; }
+}
+
+@layer components {
+  .card { @apply bg-card rounded-lg p-4 shadow-sm border border-divider; }
+  .card-lg { @apply bg-card rounded-lg p-6 shadow border border-divider; }
+  .btn-primary { @apply bg-primary text-white px-4 py-2 rounded-md hover:bg-primary-700; }
+  .btn-secondary { @apply border border-divider text-text-secondary px-4 py-2 rounded-md bg-transparent hover:bg-surface; }
+  .input-dark { @apply bg-surface text-text-primary border border-divider rounded p-2 focus:outline-none focus:ring-2 focus:ring-primary; }
+  .badge-verified { @apply inline-flex items-center gap-2 px-3 py-1 rounded bg-secondary text-black font-semibold; }
+  .muted { @apply text-text-secondary }
+}
